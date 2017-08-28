@@ -17,4 +17,15 @@
          ou
          find /nome/do/diretório/ -type f | grep -e main *.java
 
+#### 5.    Qual a função do comando history.
+        O comando history exibe o histórico de comandos do usuário o qual executou
 
+#### 6.    Qual o utilitário empregado para exibir a documentação de determinado comando.
+        man <comando>
+
+#### 7.    Qual a função do utilitário ou comando rsync?
+        O rsync tem como função copiar arquivos localmente ou em/para um host remoto
+
+#### 8.    Qual o comando para acompanhar as mudanças (acréscimos ao final) em um arquivo de texto, por exemplo, um arquivo de log?
+        tail ArquivoDeLog.log
+ 
