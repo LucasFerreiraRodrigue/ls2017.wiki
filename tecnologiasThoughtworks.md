@@ -1,5 +1,12 @@
 #### 1.    Techniques  
-* 1.Pipelines as code
+* 1.[Pipelines as code](https://docs.gocd.org/current/advanced_usage/pipelines_as_code.html)  
+
+
+
+
+
+
+
 * 2.APIs as a product
 * 3.Decoupling secret management from source code
 * 6.Lightweight Architecture Decision Records
