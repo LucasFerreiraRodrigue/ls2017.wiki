@@ -1,7 +1,7 @@
 + ####  Ambientes Integrados
 [Cloud9](https://c9.io/)  
 [CodeAnywhere](https://codeanywhere.com/)  
-[Condenvy](https://www.codenvy.com/)
+[Codenvy](https://www.codenvy.com/)
 
 + ####  Java
 IDE: [Eclipse](https://eclipse.org/)/[NetBeans](https://netbeans.org/features/index.html)/[IntelliJ IDEA](https://www.jetbrains.com/idea/)
@@ -27,7 +27,7 @@ Package Manager:[NPM](https://www.npmjs.com/)
 + ####  Swift
 IDE: [AppCode](https://www.jetbrains.com/objc/?fromMenu)/[XCode](https://developer.apple.com/xcode/ide/)/[Scade](http://www.scade.io/)
 
-Teste de Unidade:[XCTeste](https://developer.apple.com/documentation/xctest)(Somente XCode)
+Teste de Unidade:[XCTest](https://developer.apple.com/documentation/xctest)(Somente XCode)
 
 Package Manager:[Swift Package Manager](https://swift.org/package-manager/#community-proposal)
 
