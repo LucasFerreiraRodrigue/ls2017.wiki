@@ -1,13 +1,17 @@
 #### 1.    Techniques  
-* 1.[Pipelines as code](https://docs.gocd.org/current/advanced_usage/pipelines_as_code.html)  
-
-
-
-
-
-
+* 1.Pipelines as code  
+Fontes:  [GoCD](https://docs.gocd.org/current/advanced_usage/pipelines_as_code.html)/[What does pipelines as code really mean ?](https://www.gocd.org/2017/05/02/what-does-pipelines-as-code-really-mean.html)
+ 
+ A técnica "Pipelines as code" é a configuração da implementação em pipeline na forma de código fonte permitindo que a configuração possa ser tratada como um software qualquer, permitindo testes, bem como facilita a manutenção. A técnica faz parte do contexto de CD/CI onde a implementação em pipeline é usado, a ideia e que a configuração dessa implementação esteja em arquivos que possam ser lidos e/ou passar por um controle de versão.
 
 * 2.APIs as a product
+Fonte:[API as a product](http://www.apiacademy.co/resources/api-strategy-lesson-301-api-as-a-product/)
+
+ A ideia de tratar a API como um produto vem crescendo nos últimos tempos, existem empresas hoje que vendem API's para programadores consumirem. Tratar a API como um produto muda a motivação da construção, por exemplo empresas que adotam essa ideia tem programadores como clientes logo sua API busca solucionar problemas que os programadores possuem.
+
+
+
+
 * 3.Decoupling secret management from source code
 * 6.Lightweight Architecture Decision Records
 * 7.Progressive Web Applications
