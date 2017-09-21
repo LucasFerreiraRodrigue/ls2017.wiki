@@ -12,7 +12,15 @@ Fonte:[API as a product](http://www.apiacademy.co/resources/api-strategy-lesson-
  A ideia de tratar a API como um produto vem crescendo nos últimos tempos, existem empresas hoje que vendem API's para programadores consumirem. Tratar a API como um produto muda a motivação da construção, por exemplo empresas que adotam essa ideia tem programadores como clientes logo sua API busca solucionar problemas que os programadores possuem.
 
 
-* 3.Decoupling secret management from source code
+* 3.Decoupling secret management from source code  
+Fonte:[]()
+
+ 
+
+
+
+
+
 * 6.Lightweight Architecture Decision Records
 * 7.Progressive Web Applications
 * 9.Serverless architecture
@@ -36,7 +44,13 @@ Fonte:[API as a product](http://www.apiacademy.co/resources/api-strategy-lesson-
 * 73.Spacemacs  
 
 #### 4.     Languages and frameworks
-* 81.Redux
+* 81.Redux    
+Fonte:[ReduX](http://redux.js.org/)  
+
+ Redux é um container para aplicações em javaScript, faz com que as aplicações tenham o mesmo comportamento em diferentes ambientes.
+
+
 * 93.ECMAScript 2017
 * 94.Instana
 * 100.PostCSS  
+  
