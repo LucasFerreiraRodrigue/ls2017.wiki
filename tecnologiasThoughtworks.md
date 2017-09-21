@@ -13,7 +13,7 @@ Fonte:[API as a product](http://www.apiacademy.co/resources/api-strategy-lesson-
 
 
 * 3.Decoupling secret management from source code  
-Fonte:[]()
+
 
  
 
@@ -50,7 +50,10 @@ Fonte:[ReduX](http://redux.js.org/)
  Redux é um container para aplicações em javaScript, faz com que as aplicações tenham o mesmo comportamento em diferentes ambientes.
 
 
-* 93.ECMAScript 2017
+* 93.ECMAScript 2017  
+Fonte:[ES8](https://www.ecma-international.org/publications/standards/Ecma-262.htm)  
+ ECMAScript é a linguagem na qual o JavaScript se baseia a ECMAScript 2017 ou ES8 é a oitava versão da linguagem. A ultima versão traz novas funções como String padding, que preenche o inicio ou final de uma string e Object.values que  retorna um array de valores das propriedades enumeráveis do objeto.
+
 * 94.Instana
 * 100.PostCSS  
   
