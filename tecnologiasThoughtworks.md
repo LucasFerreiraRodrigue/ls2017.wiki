@@ -32,9 +32,29 @@ Fonte:[API as a product](http://www.apiacademy.co/resources/api-strategy-lesson-
 
 #### 2.     Platforms  
 * 27.Auth0  
-* 33.Amazon API Gateway 
-* 37.DataStax Enterprise Graph 
-* 39.Ethereum 
+Fonte:[Auth0](https://auth0.com/)
+
+ Auth0 é uma plataforma que facilita o gerenciamento de usuários e suas permissões dentro de uma aplicação. Auth0 faz uma "ponte" entre o usuário e a aplicação facilitando a forma como o usuário autentica sua identidade para se conectar a aplicação. Autenticação que pode ser feita através de usuário e senha, login de redes sociais, por meio de outras plataformas(como Google Apps), pela digital do usuário, SMS, entre outros.  
+
+
+
+* 33.Amazon API Gateway  
+Fonte:[Amazon API Gateway](https://aws.amazon.com/pt/api-gateway/)  
+
+
+ A amazon API gateway é uma plataforma onde desenvolvedores gerenciem API's de qualquer escala. O desenvolvedor deve somente publicar a API, depois disso toda a chamada à API é resolvido pela plataforma, então processo de autorização, controle de acesso, gerenciamento de trafego, são todos resolvido pela plataforma
+
+
+* 37.DataStax Enterprise Graph  
+Fonte:[DataStax Enterprise Graph](https://www.datastax.com/products/datastax-enterprise-graph)  
+
+ O datastax enterprise graph é um banco de dados orientado a grafos,usando o apache cassandra o DSE graph consegue lidar com data de qualquer escala. O armazenamento em grafo parte do principio de que cada objeto armazenado é um vértice e o relacionamento entre os objetos são as bordas, esse principio busca simplificar relacionamentos complexos.  
+ 
+* 39.Ethereum  
+Fonte:[]()  
+
+
+ 
 * 52.wit.ai  
 
 #### 3.     Tools
