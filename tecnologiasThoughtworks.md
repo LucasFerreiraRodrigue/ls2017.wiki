@@ -81,5 +81,5 @@ Fonte:[Instana](https://www.instana.com/)
 * 100.PostCSS  
 Fonte:[PostCSS](https://github.com/postcss/postcss)
 
-PostCSS é um framework de javascript baseado no  node.js, com o intuito de de manusear documentos css. O que torna o PostCSS atraente e a vasta quantidade de Puglins, mais de 200.   
+PostCSS é um framework de javascript baseado no  node.js, com o intuito de de manusear documentos css. O que torna o PostCSS atraente e a vasta quantidade de Plugins, mais de 200.   
   
