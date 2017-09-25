@@ -38,10 +38,29 @@ Fonte:[API as a product](http://www.apiacademy.co/resources/api-strategy-lesson-
 * 52.wit.ai  
 
 #### 3.     Tools
-* 59.Galen
-* 60.HashiCorp Vault
-* 64.Talisman
-* 73.Spacemacs  
+* 59.Galen  
+Fonte:[Galen](http://galenframework.com/)
+
+ Galen é um framework que automatiza testes no layout de paginas web, o framework realiza os testes pelos locais onde os objetos estão na pagina, o framework testa tambem layouts responsivos. Utiliza sintaxe própria e de regras para descrever a pagina a ser testada.
+
+
+* 60.HashiCorp Vault   
+Fonte:[Vault](https://github.com/hashicorp/vault)
+
+ Vault é uma ferramenta que gerencia o acesso a "segredos", vault considera como "segredos" qualquer coisa que o usuário deseje que tenha um rigoroso controle de acesso como senhas, certificados, chaves de API e outros. A ferramenta encripta e decripta mensagens sem ser necessário armazená-las, alem de gerar um acesso de dinâmico em que a permissão é valida somente naquele momento especifico.
+ 
+* 64.Talisman  
+Fonte:[Talisman](https://github.com/thoughtworks/talisman)
+
+ Talisman é uma ferramenta que valida mudanças no código, antes do push para o Git ser efetivado, como chaves SSH, chaves privadas, tokens de acesso entre outros. A validação é feita pelo nomes dos arquivos bem como seu conteúdo. O uso do talisman previne que erros de segurança graves passem despercebidos.
+
+
+
+* 73.Spacemacs    
+Fonte:[Spacemacs](https://github.com/syl20bnr/spacemacs)  
+  
+ Spacemacs é um editor baseado em Emacs e Vim, com o intuito de aproveitar as vantagens das duas ferramentas. Usuários de ambos editores podem usar o Spacemacs no estilo Emacs ou Vim. 
+
 
 #### 4.     Languages and frameworks
 * 81.Redux    
@@ -52,8 +71,15 @@ Fonte:[ReduX](http://redux.js.org/)
 
 * 93.ECMAScript 2017  
 Fonte:[ES8](https://www.ecma-international.org/publications/standards/Ecma-262.htm)  
+ 
  ECMAScript é a linguagem na qual o JavaScript se baseia a ECMAScript 2017 ou ES8 é a oitava versão da linguagem. A ultima versão traz novas funções como String padding, que preenche o inicio ou final de uma string e Object.values que  retorna um array de valores das propriedades enumeráveis do objeto.
 
-* 94.Instana
+* 94.Instana  
+Fonte:[Instana](https://www.instana.com/)
+
+ Instana monitora perfomace de aplicações automatizadamente, previnindo erros fatais na infraestrutura do software. Traz suporte a nove linguagens, entre elas java, node.js, .net, bem como os principais navegadores de internet, suporta mais de 50 tecnologias.  
 * 100.PostCSS  
+Fonte:[PostCSS](https://github.com/postcss/postcss)
+
+PostCSS é um framework de javascript baseado no  node.js, com o intuito de de manusear documentos css. O que torna o PostCSS atraente e a vasta quantidade de Puglins, mais de 200.   
   
