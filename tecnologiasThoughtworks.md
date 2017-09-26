@@ -13,22 +13,56 @@ Fonte:[API as a product](http://www.apiacademy.co/resources/api-strategy-lesson-
 
 
 * 3.Decoupling secret management from source code  
+Fonte:[Vault](https://github.com/hashicorp/vault)
+
+ Por mais que existam ferramentas capazes de garantir segurança de segredos dentro do código fonte, vale a pena lembrar que existem ferramentas que os armazenam fora do código fonte. Vault é um exemplo de uma ferramenta que gerencia esses segredos fora do código fonte.
+
+* 6.Lightweight Architecture Decision Records    
+Fonte:[Dev9](https://dev9.com/blog-posts/2017/5/increasing-software-transparency-with-lightweight-architectural-decision-records)/[ADR Template](https://github.com/joelparkerhenderson/architecture_decision_record)
+
+ É uma técnica em que consistem em documentar as decisões arquiteturais de um projeto de maneira objetiva e simples, focando o porquê da decisão, já que esse "porquê" se mostra difícil de expor em gráficos e diagramas, um esboço de um documento de ADR simplificado tem por exemplo um título, motivação, decisão e consequência.
 
 
- 
+* 7.Progressive Web Applications  
+Fonte:[Progressive Web Apps](https://developers.google.com/web/progressive-web-apps/)/[Primeiro Progressive Web App](https://developers.google.com/web/fundamentals/getting-started/codelabs/your-first-pwapp/?hl=pt-br)  
+
+ Progressive Web Applications é uma tendencia que vem crescendo devido a inferioridade de paginas web em dispositivos moveis, buscando equiparar a performace de aplicativos nativos o PWA nada mais é do que paginas web que se comportam como aplicativos nativos.
 
 
+* 9.Serverless architecture  
+Fonte:[What is Serverless](https://www.martinfowler.com/articles/serverless.html#WhatIsServerless)  
+
+ Aplicações sem servidor são aquelas que depende totalmente ou significativamente de terceiros para gerenciar toda logica do lado do servidor. São consideradas também aplicações em que a logica do servidor esta contida em contêineres e dado um certo evento são executadas.
 
 
+* 10.Client-directed query  
+Fonte:[GraphQL vs REST](https://dev-blog.apollodata.com/graphql-vs-rest-5d425123e34b)/[GraphQL como ele pode te ajudar](https://www.treinaweb.com.br/blog/voce-conhece-o-graphql-e-como-ele-pode-te-ajudar/)  
 
-* 6.Lightweight Architecture Decision Records
-* 7.Progressive Web Applications
-* 9.Serverless architecture
-* 10.Client-directed query
-* 13.Differential privacy
-* 16.Social code analysis
-* 19.Anemic REST
-* 22.Enterprise-wide integration test environments   
+
+ A maioria das aplicações hoje em dia se utilizam da arquitetura REST, porem com o uso da mesma buscar um dado pode exigir várias chamadas REST o que pode afetar a performance do aplicativo. Uma solução a esse problema é o uso do GraphQL em que o dado que seria necessário várias chamadas REST, é possível em uma query.
+
+
+* 13.Differential privacy  
+Fonte:[What is Dfferential Privacy](https://blog.cryptographyengineering.com/2016/06/15/what-is-differential-privacy/)  
+
+ É uma técnica com o intuito de prevenir a exposição de dados privados do usuário e ao mesmo tempo tirar dados significativos do usuário, para que isso aconteça temos por exemplo um banco e a cada pesquisa feita no banco contendo usuários o DP torna o resultado da pesquisa menos preciso adicionando "barulhos" à saída porem prevenindo que dados pessoais entrem na pesquisa. Tendo isso em mente vale lembrar que um banco possui um limite de pesquisas seguras que podem ser feitas, tendo em vista que cada pesquisa feita resulta em mais dados privados
+
+
+* 16.Social code analysis  
+Fonte:[CodeScene](https://codescene.io/about)
+
+ Social code analysis consiste na técnica que busca a qualidade do código e ate predizer a evolução do software, por meio do comportamento do desenvolvedor em relação ao código, por exemplo frequência em que o código é modificado ou quem o modificou. Uma ferramente que automatiza essa técnica é o codescene por meio de um repositório Git
+
+* 19.Anemic REST  
+Fonte:[Anemic Domain Model](https://www.martinfowler.com/bliki/AnemicDomainModel.html)  
+
+ Semelhante ao anemic domain, aplicações que aparentemente implementam uma arquitetura REST mas que na verdade não a implementam como um todo, só uma parte da arquitetura.  
+
+
+* 22.Enterprise-wide integration test environments  
+Fonte:[System Integration TesT Environment](https://www.if4it.com/SYNTHESIZED/GLOSSARY/S/System_Integration_Test_Environment_SIT.html)  
+
+ Deve-se tomar cuidado quando testar a integridade do sistema ao todo, alem de ser um processo lento e caro de se manter, devemos levar em conta que o resultado não é consistente, em alguns casos dividir os sub sistemas em partes isoladas pode ser mais eficiente, já que o principal motivo do teste em si é avaliar a integridade do dado.
 
 #### 2.     Platforms  
 * 27.Auth0  
@@ -51,11 +85,14 @@ Fonte:[DataStax Enterprise Graph](https://www.datastax.com/products/datastax-ent
  O datastax enterprise graph é um banco de dados orientado a grafos,usando o apache cassandra o DSE graph consegue lidar com data de qualquer escala. O armazenamento em grafo parte do principio de que cada objeto armazenado é um vértice e o relacionamento entre os objetos são as bordas, esse principio busca simplificar relacionamentos complexos.  
  
 * 39.Ethereum  
-Fonte:[]()  
+Fonte:[Etherum](https://www.ethereum.org/)      
 
-
+ Ethereum é uma plataforma baseada em blockchain que visa permitir que desenvolvedores construam e implemente aplicações de forma decentralizada, por exemplo sem ter que depender de uma plataforma para gerenciar aplicação ou publica-la. Ethereum implementa o conceito de contratos inteligentes facilitando a troca de qualquer coisa entre dois indivíduos, esse contratos funcionam junto ao blockchain, quando as condições do contrato são cumpridas o contrato age como um programa que se auto opera, impedindo assim qualquer interferencia.
  
 * 52.wit.ai  
+Fonte:[wit.ai](https://wit.ai/)  
+
+ Wit.ai é uma plataforma que facilita a implementação de progamas que usam NLP, que pode ser traduzido como processamento de linguagem natural. A plataforma lida com toda a parte de NLP para que o desenvolvedor foque somente nas funcionalidades do aplicativo
 
 #### 3.     Tools
 * 59.Galen  
@@ -98,6 +135,8 @@ Fonte:[ES8](https://www.ecma-international.org/publications/standards/Ecma-262.h
 Fonte:[Instana](https://www.instana.com/)
 
  Instana monitora perfomace de aplicações automatizadamente, previnindo erros fatais na infraestrutura do software. Traz suporte a nove linguagens, entre elas java, node.js, .net, bem como os principais navegadores de internet, suporta mais de 50 tecnologias.  
+
+
 * 100.PostCSS  
 Fonte:[PostCSS](https://github.com/postcss/postcss)
 
