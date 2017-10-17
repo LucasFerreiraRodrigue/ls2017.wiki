@@ -21,4 +21,7 @@ Diagrama de dependência do projeto o qual pode ser exibido no ponto de vista de
 ![](https://github.com/LucasFerreiraRodrigue/ls2017/blob/master/Imagens/Aula%20Arquitetura/DependencyGraphSnapshot.png)  
 
 Matriz de dependência do projeto o qual pode ser exibido no ponto de vista de pacotes e classes  
-![](https://github.com/LucasFerreiraRodrigue/ls2017/blob/master/Imagens/Aula%20Arquitetura/DependencyMatrixSnapshot.png)
+![](https://github.com/LucasFerreiraRodrigue/ls2017/blob/master/Imagens/Aula%20Arquitetura/DependencyMatrixSnapshot.png)  
+
+Visualização das métricas do projeto por meio de um treemap, onde os retângulos representam uma hierarquia, um projeto possui pacotes, pacotes possuem tipos, tipos possuem métodos e campos. As cores fazem referencias à mas praticas detectadas pelas regras do CQlinq  
+![](https://github.com/LucasFerreiraRodrigue/ls2017/blob/master/Imagens/Aula%20Arquitetura/arq3.png)
