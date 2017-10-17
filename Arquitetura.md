@@ -3,4 +3,22 @@ JArchitect é uma ferramenta que simplifica o gerenciamento de código Java. Arq
 
 
 
-O projeto escolhido para uso da ferramenta: 
+O projeto escolhido para uso da ferramenta: https://github.com/LucasFerreiraRodrigue/travisci_exemplo
+
+
+A analise do projeto foi feita atraves da opção   
+![](https://github.com/LucasFerreiraRodrigue/ls2017/blob/master/Imagens/Aula%20Arquitetura/arq1.png)  
+que exige o arquivo .project  
+![](https://github.com/LucasFerreiraRodrigue/ls2017/blob/master/Imagens/Aula%20Arquitetura/arq2.png)  
+
+Apos analise do código, a ferramenta exibe um dashboard  
+![](https://github.com/LucasFerreiraRodrigue/ls2017/blob/master/Imagens/Aula%20Arquitetura/arq4.png)  
+![](https://github.com/LucasFerreiraRodrigue/ls2017/blob/master/Imagens/Aula%20Arquitetura/arq5.png)  
+  
+  
+
+Diagrama de dependência do projeto o qual pode ser exibido no ponto de vista de pacotes e classes  
+![](https://github.com/LucasFerreiraRodrigue/ls2017/blob/master/Imagens/Aula%20Arquitetura/DependencyGraphSnapshot.png)  
+
+Matriz de dependência do projeto o qual pode ser exibido no ponto de vista de pacotes e classes  
+![](https://github.com/LucasFerreiraRodrigue/ls2017/blob/master/Imagens/Aula%20Arquitetura/DependencyMatrixSnapshot.png)
