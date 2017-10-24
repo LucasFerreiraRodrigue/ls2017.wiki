@@ -52,6 +52,30 @@ O gráfico de Threads mostra a quantidade de threads vivas bem como a de daemon 
 
 As threads são visualizadas em mais detalhes na aba threads  
 ![](https://github.com/LucasFerreiraRodrigue/ls2017/blob/master/Imagens/VisualVM/visualvm9.png)  
-  
+A ferramenta da a opção de fazer um thread dump, fornece um relatório com o stack trace das threads ativas da aplicação, que ajuda a resolver problemas de deadlock  
+![](https://github.com/LucasFerreiraRodrigue/ls2017/blob/master/Imagens/VisualVM/visualvm10.png)  
 
+---  
+ 
+#### Sampler/Profiler  
+
+A opção cpu monitoria a performance da aplicação, e a opção memory monitora o uso de memoria da aplicação. Logo abaixo esta os snapshots do momento da execução do comando
+  
+  
+CPU  
+![](https://github.com/LucasFerreiraRodrigue/ls2017/blob/master/Imagens/VisualVM/visualvm11.png)  
+  
+Memory  
+![](https://github.com/LucasFerreiraRodrigue/ls2017/blob/master/Imagens/VisualVM/visualvm12.png)    
+  
+  
+A ferramenta oferece a opção de executar um heap dump, fornecendo o seguinte relatorio.  
+
+![](https://github.com/LucasFerreiraRodrigue/ls2017/blob/master/Imagens/VisualVM/visualvm13.png)  
+  
+A aba classes mostra uma lista de classes e a quantidades de vezes que a mesma foi instanciada  
+![](https://github.com/LucasFerreiraRodrigue/ls2017/blob/master/Imagens/VisualVM/visualvm14.png)  
+  
+Dado uma classe desejada, a aba de instancias mostra os objetos instanciados a partir da classe selecionada  
+![](https://github.com/LucasFerreiraRodrigue/ls2017/blob/master/Imagens/VisualVM/visualvm15.png)
   
