@@ -6,4 +6,4 @@ Ao iniciar a ferramenta a aba de aplicações é exibida
 
 ![](https://github.com/LucasFerreiraRodrigue/ls2017/blob/master/Imagens/VisualVM/visualvm1.png)  
 
-Todas 
+Em local todas as aplicações sendo executadas na JVM são exibidas, expandindo
