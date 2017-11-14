@@ -13,6 +13,6 @@
     possuem o mesmo bloco de código duplicado.  
   
     Uma possível solução é a refatoração dos nomes dos métodos que estão duplicados 
-    nos blocos 
+    nos blocos. 
 #### 6.    Qual a classe testada que possui o maior percentual de cobertura mas que é menor que 100%?  
     BaseTreeVisitor.java 
